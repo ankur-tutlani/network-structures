@@ -79,6 +79,14 @@ python section1_network_characteristics_v4_copy.py --input payoff_revised/revise
 
 Each script can be run with `--help` to see its command-line options. Most analysis scripts require simulation CSV or Excel workbooks as inputs. Those datasets are not included in this repository.
 
+## Citation
+
+If you use this code in your research, please cite the journal paper:
+
+> Ankur Tutlani and Dushyant Kumar, "Network structures and norm stability: A computational exploration," *Physica A: Statistical Mechanics and its Applications*, vol. 704 (2026), article 132135. https://doi.org/10.1016/j.physa.2026.132135
+
+This citation is also available in [`CITATION.cff`](CITATION.cff) for automatic citation tools.
+
 ## Repository Contents
 
 - `reviewer_batch_v11_paired_payoff_initial_copy.py`: paired payoff and initial-state simulations, plus size and structure experiment modes.

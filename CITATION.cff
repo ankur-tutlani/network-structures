@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the following paper."
+title: "Network Structures"
+authors:
+  - family-names: Tutlani
+    given-names: Ankur
+  - family-names: Kumar
+    given-names: Dushyant
+preferred-citation:
+  type: article
+  title: "Network structures and norm stability: A computational exploration"
+  authors:
+    - family-names: Tutlani
+      given-names: Ankur
+    - family-names: Kumar
+      given-names: Dushyant
+  journal: "Physica A: Statistical Mechanics and its Applications"
+  volume: "704"
+  pages: "132135"
+  year: 2026
+  doi: "10.1016/j.physa.2026.132135"
+  url: "https://www.sciencedirect.com/science/article/pii/S0378437126008812"
